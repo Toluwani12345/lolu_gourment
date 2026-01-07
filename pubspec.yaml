@@ -1,0 +1,48 @@
+name: lolu_gourment
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+
+dependencies:
+  material_design_icons_flutter:
+  flutter:
+    sdk: flutter
+
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+  flutter_lints: ^5.0.0
+
+
+flutter:
+
+
+  uses-material-design: true
+  assets:
+    - images/burger.jpg
+    - images/cheesechilly.jpg
+    - images/noodles.jpg
+    - images/pizza.jpg
+    - images/hawkers.jpg
+    - images/bluehill.jpg
+    - images/pizzahut.jpg
+    - images/flipping.jpg
+    - assets/data.json
+
+
+  fonts:
+    - family: Samantha
+      fonts:
+        - asset: fonts/Samantha.ttf
